@@ -23,6 +23,7 @@ You can also add and delete products and offers through the API.
 
 - Java 17 and Spring Boot 3.2.3
 - Maven for building the project
+ - Gradle (optional) or Maven for building the project
 - H2 database (runs in memory, no installation needed)
 - JUnit and Mockito for testing
 
@@ -31,6 +32,15 @@ You can also add and delete products and offers through the API.
 First, make sure you have Java 17 and Maven installed on your computer. You can check by running `java -version` and `mvn -version`.
 
 Start the app with `mvn spring-boot:run`.
+
+Or with Gradle (if you prefer):
+
+- Generate wrapper (optional, once):
+  - `gradle wrapper`
+- Start with system Gradle:
+  - `gradle bootRun`
+- Or using the wrapper if present:
+  - `./gradlew bootRun`
 
 The app will start at `http://localhost:8080`.
 
